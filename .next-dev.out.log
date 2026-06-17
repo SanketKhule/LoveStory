@@ -1,0 +1,18 @@
+▲ Next.js 16.3.0-canary.53 (webpack)
+- Local:         http://localhost:3001
+- Network:       http://172.20.10.2:3001
+✓ Ready in 570ms
+
+○ Compiling / ...
+ GET / 200 in 8.8s (next.js: 8.1s, application-code: 722ms)
+ GET / 200 in 250ms (next.js: 15ms, application-code: 235ms)
+ GET / 200 in 98ms (next.js: 3ms, application-code: 95ms)
+ GET / 200 in 168ms (next.js: 7ms, application-code: 161ms)
+ GET / 200 in 556ms (next.js: 8ms, application-code: 548ms)
+ GET / 200 in 195ms (next.js: 7ms, application-code: 188ms)
+ GET / 200 in 1071ms (next.js: 336ms, application-code: 735ms)
+ GET / 200 in 283ms (next.js: 4ms, application-code: 279ms)
+ GET / 200 in 257ms (next.js: 3ms, application-code: 254ms)
+ GET / 200 in 677ms (next.js: 34ms, application-code: 643ms)
+ GET / 200 in 716ms (next.js: 148ms, application-code: 568ms)
+[?25h
